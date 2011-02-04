@@ -2,9 +2,21 @@
 
 ## [Simple Animation](http://www.mikechambers.com/blog/2011/01/19/getting-started-with-the-canvas-element-and-easeljs/)
 
+Simple example that shows how to do basic animation in EaselJS.
+
+Complete code included.
+
 ## [Follow Drone](http://www.mikechambers.com/blog/2011/01/24/easeljs-example-follow-drone/)
 
+Uses EaselJS to create a snake like shape that follows you mouse.
+
+Complete code is included.
+
 ## [Pixel Flow](http://www.mikechambers.com/blog/2011/02/02/pixelflow-easeljs-canvas-dynamic-graphics-example/)
+
+A simple example / app that allows you to choose an image, and then create some designs using the colors from the image. The core drawing functionality is built about the HTML5 canvas element and the EaselJS library. It also leverages CSS3 transitions and transformation for animating the UI elements (loading and unloading).
+
+Complete code is included.
 
 # Project Examples
 

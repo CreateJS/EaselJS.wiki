@@ -3,5 +3,7 @@ The Easel Javascript library provides a full, hierarchical display list, a core 
 * [Project Home](http://easeljs.com/)
 * [[Articles and Tutorials]]  
 * [[Examples]]  
-* [[Events]]  
+* [[Events]]
+* Release Checklist
+* Release History
 

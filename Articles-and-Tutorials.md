@@ -1,1 +1,7 @@
-Articles and Tutorials
+## [Getting Started with EaselJS](http://www.mikechambers.com/blog/2011/01/19/getting-started-with-the-canvas-element-and-easeljs/)
+
+Provides a quick overview of EaselJS, and shows how to create a simple project that animates a shape.
+
+## [Layering Multiple Canvas Elements using JavaScript and EaselJS](http://www.mikechambers.com/blog/2011/01/25/layering-multiple-canvas-elements-using-javascript-and-easeljs/)
+
+Demonstrates how to manage multiple Stages and Canvases using EaselJS.

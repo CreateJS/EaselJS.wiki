@@ -1,3 +1,11 @@
+# Community Examples
+
+## [Simple Animation](http://www.mikechambers.com/blog/2011/01/19/getting-started-with-the-canvas-element-and-easeljs/)
+
+## [Follow Drone](http://www.mikechambers.com/blog/2011/01/24/easeljs-example-follow-drone/)
+
+## [Pixel Flow](http://www.mikechambers.com/blog/2011/02/02/pixelflow-easeljs-canvas-dynamic-graphics-example/)
+
 # Project Examples
 
 ## Bar Graph
@@ -35,12 +43,4 @@
 ## Text Test
 
 ## Text Wrapping
-
-# Community Examples
-
-## [Simple Animation](http://www.mikechambers.com/blog/2011/01/19/getting-started-with-the-canvas-element-and-easeljs/)
-
-## [Follow Drone](http://www.mikechambers.com/blog/2011/01/24/easeljs-example-follow-drone/)
-
-## [Pixel Flow](http://www.mikechambers.com/blog/2011/02/02/pixelflow-easeljs-canvas-dynamic-graphics-example/)
 

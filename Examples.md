@@ -1,46 +1,46 @@
-## Project Examples
+# Project Examples
 
-### Bar Graph
+## Bar Graph
 
-### Bitmap Sequences
+## Bitmap Sequences
 
-### Drag and Drop
+## Drag and Drop
 
-### Drag and Drop #2
+## Drag and Drop #2
 
-### Extract Frame from SpriteSheet
+## Extract Frame from SpriteSheet
 
-### Global to Local
+## Global to Local
 
-### Global to Local #2
+## Global to Local #2
 
-### Graphics Test
+## Graphics Test
 
-### Graphics Test Tiny
+## Graphics Test Tiny
 
-### Icons
+## Icons
 
-### localToGlobal API
+## localToGlobal API
 
-### Matrix Test
+## Matrix Test
 
-### Skew Test
+## Skew Test
 
-### Sparkles
+## Sparkles
 
-### Sparkles Fade
+## Sparkles Fade
 
-### Sprite Sheet Flip
+## Sprite Sheet Flip
 
-### Text Test
+## Text Test
 
-### Text Wrapping
+## Text Wrapping
 
-## Community Examples
+# Community Examples
 
-### [Simple Animation](http://www.mikechambers.com/blog/2011/01/19/getting-started-with-the-canvas-element-and-easeljs/)
+## [Simple Animation](http://www.mikechambers.com/blog/2011/01/19/getting-started-with-the-canvas-element-and-easeljs/)
 
-### [Follow Drone](http://www.mikechambers.com/blog/2011/01/24/easeljs-example-follow-drone/)
+## [Follow Drone](http://www.mikechambers.com/blog/2011/01/24/easeljs-example-follow-drone/)
 
-### [Pixel Flow](http://www.mikechambers.com/blog/2011/02/02/pixelflow-easeljs-canvas-dynamic-graphics-example/)
+## [Pixel Flow](http://www.mikechambers.com/blog/2011/02/02/pixelflow-easeljs-canvas-dynamic-graphics-example/)
 

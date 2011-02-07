@@ -1,6 +1,6 @@
-Command questions and answers about developing with EaselJS.
+Common questions and answers about developing with EaselJS.
 
-h2. What does it mean when I get browser security errors when working with certain APIs?
+h2. Why do I get browser security errors when working with certain APIs?
 
 When working with loaded images and canvas on your local file system, some browsers 
 will throw security errors. This may occur when using SpriteSheetUtils or getObjectsUnderPoint, 

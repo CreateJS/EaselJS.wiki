@@ -15,10 +15,10 @@ Called on DisplayObject. Called when the mouse is pressed down over the display 
 Called on DisplayObject. Called when the mouse is pressed down, then released over the same display object.
 
 *onMouseDown*
-Called on Stage. Called when the mouse is pressed down anywhere over the stage.
+Called on Stage. Called when the mouse is pressed down anywhere over the stage. This event is not broadcast for individual DisplayObjects.
 
 *onMouseUp*
-Called on Stage and MouseEvent (only instances passed to onPress handlers). Called when the mouse is released anywhere on the page.
+Called on Stage and MouseEvent (only instances passed to onPress handlers). Called when the mouse is released anywhere on the page. This event is not broadcast for individual DisplayObjects.
 
 *onMouseMove*
-Called on Stage and MouseEvent (only instances passed to onPress handlers). Called when the mouse moves anywhere on the stage.
+Called on Stage and MouseEvent (only instances passed to onPress handlers). Called when the mouse moves anywhere on the stage. This event is not broadcast for individual DisplayObjects.

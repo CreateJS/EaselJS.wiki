@@ -1,7 +1,3 @@
-h2. Event Types
-
-h3. MouseEvents
-
 A MouseEvent instance is passed as the only parameter for all mouse event callbacks. It includes stageX and stageY properties, which indicate the cursor's position relative to the stage coordinates. It also exposes onMouseMove & onMouseUp callbacks, which are only functional when the event object is passed to an onPress handler.
 
 In the following example, "pressed" will be logged to the console when the mouse is pressed down over myShape, and thereafter "mouse moved" will be logged until the mouse is released whenever the mouse moves.
@@ -10,6 +6,8 @@ In the following example, "pressed" will be logged to the console when the mouse
   mouseEvent.onMouseMove = function(mouseEvent) { console.log("mouse moved: "+mouseEvent.stageX+","+mouseEvent.stageY); }
 }
 </code></pre>
+
+h2. Mouse events
 
 h3. onPress
 
@@ -31,7 +29,7 @@ h3. onMouseMove
 
 Called on Stage and MouseEvent (only instances passed to onPress handlers). Called when the mouse moves anywhere on the stage. This event is not broadcast for individual DisplayObjects.
 
-h2. Where are events called?
+h2. Where are MouseEvents broadcast?
 
 *Stage Only*
 

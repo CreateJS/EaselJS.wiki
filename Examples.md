@@ -20,6 +20,8 @@ Complete code is included.
 
 ## Project Examples
 
+Example included as part of the project and checked into GitHub at [https://github.com/gskinner/EaselJS/tree/master/src/example](https://github.com/gskinner/EaselJS/tree/master/src/examples) .
+
 ### Bar Graph
 
 ### Bitmap Sequences

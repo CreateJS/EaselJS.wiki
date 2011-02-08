@@ -1,0 +1,24 @@
+h2. Building the source
+
+Currently, in order to build the minified easel.js file, we use the "Google Closure compiler":http://code.google.com/closure/compiler/docs/gettingstarted_app.html wrapped in a custom bash file. The build.bash file is in the build/ directory, and should be run from within that directory.
+
+<code>./build.bash path-google-closure-jar</code>
+
+So, for example:
+
+<code>./build.bash ~/bin/compiler.jar</code>
+
+This will place the minified file in the build/output/ directory.
+
+Note, we want to change this to a more formal build tool, such as ANT.
+
+h3. Tagging the Release
+
+When a release is ready to tag, use the following git command:
+
+<pre><code>git tag -a release_v0.3.0
+git push --tags</code></pre>
+
+There is a good reference on tagging at
+
+"http://book.git-scm.com/3_git_tag.html":http://book.git-scm.com/3_git_tag.html

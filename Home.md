@@ -9,6 +9,7 @@ The Easel Javascript library provides a full, hierarchical display list, a core 
 
 ### Project Administrative
 
+* [[Contributors]]
 * [[Release Checklist]]
 * [[Build]]
 

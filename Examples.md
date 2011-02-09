@@ -18,6 +18,12 @@ A simple example / app that allows you to choose an image, and then create some 
 
 Complete code is included.
 
+### [Spiral Designer](http://www.mikechambers.com/blog/2011/02/09/example-creating-spirals-designs-with-canvas-and-easeljs/)
+
+Example that uses EaselJS to create designs / graphics based on spirals.
+
+Complete code is included.
+
 ## Project Examples
 
 Example included as part of the project and checked into GitHub at [https://github.com/gskinner/EaselJS/tree/master/src/example](https://github.com/gskinner/EaselJS/tree/master/src/examples) .

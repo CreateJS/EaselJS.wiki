@@ -1,4 +1,4 @@
-A list of developers who have contributed to EaselJS.
+Individuals who have contributed to EaselJS.
 
 * [Grant Skinner](http://gskinner.com/)
 * [Mike Chambers](http://www.mikechambers.com)

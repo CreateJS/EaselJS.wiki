@@ -11,5 +11,6 @@ The Easel Javascript library provides a full, hierarchical display list, a core 
 
 * [[Contributors]]
 * [[Release Checklist]]
+* [[Documentation]]
 * [[Build]]
 

@@ -1,0 +1,4 @@
+We are currently in the process of switching from JSDoc to "YUI Doc":http://developer.yahoo.com/yui/yuidoc/ for documentation generation.
+
+
+

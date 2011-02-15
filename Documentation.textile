@@ -33,6 +33,16 @@ This block should be at the top (under the license) of every JavaScript file:
   */
 ```
 
+h3. Classes
+
+```javascript
+/**
+ * DESCRIPTION
+ * @class CLASS_NAME
+ * @static REQUIRED IF CLASS SHOULD NOT BE INSTANTIATED
+ **/
+```
+
 h3. Methods
 
 ```javascript

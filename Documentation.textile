@@ -20,6 +20,16 @@ In addition to support for built in types:
 
 You can also specify custom types, such as {Point}
 
+h3. Methods
 
+```javascript+cheetah
+ /**
+ * DESCRIPTION
+ * @method METHOD_NAME
+ * @static REQUIRED IF METHOD IS STATIC
+ * @param {TYPE} PARAM_NAME DESCRIPTION
+ * @return {TYPE} DESCRIPTION
+ **/
+```
 
 

@@ -55,4 +55,15 @@ h3. Methods
  **/
 ```
 
+h3. Events
+
+Note, events must be declared after the class declaration for the class they are associated with.
+
+```javascript
+ /**
+ * DESCRIPTION
+ * @event EVENT_NAME
+ * @param {TYPE} NAME DESCRIPTION
+ */
+```
 

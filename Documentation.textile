@@ -1,4 +1,25 @@
 We are currently in the process of switching from JSDoc to "YUI Doc":http://developer.yahoo.com/yui/yuidoc/ for documentation generation.
 
+h2. Yui Doc Documentation
+
+* "Official Yui Documentation":http://developer.yahoo.com/yui/yuidoc/
+* "Building Documentation with YUI Doc Slides":http://www.slideshare.net/ysaw/beautiful-documentation-with-yui-doc
+* "Building Documentation Yui Doc Video and Transcript":http://developer.yahoo.com/yui/theater/video.php?v=woods-yuiconf2009-yuidoc
+
+Below is information not covered in the official documentation.
+
+h3. Supported types
+
+In addition to support for built in types:
+
+* Object
+* Array
+* String
+* Boolean
+* Number
+
+You can also specify custom types, such as {Point}
+
+
 
 

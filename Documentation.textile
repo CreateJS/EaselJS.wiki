@@ -86,3 +86,29 @@ Note, events must be declared after the class declaration for the class they are
  */
 ```
 
+h3. Private / Protected Members
+
+In general, all internal implimentation properties and methods should be marked as protected and not as private. Members should only be marked as private if they should not be accessed by subclasses.
+
+It is not necessary to completely document protected APIs, although you should include the primary information:
+
+```javascript
+ /** 
+ * DESCRIPTION_OPTIONAL
+ * @property NAME
+ * @type TYPE
+ * @protected 
+ **/
+```
+
+or for a method:
+
+```javascript
+ /** 
+ * DESCRIPTION_OPTIONAL
+ * @method NAME
+ * @param {TYPE} NAME DESCRIPTION_OPTIONAL
+ * @protected 
+ **/
+```
+

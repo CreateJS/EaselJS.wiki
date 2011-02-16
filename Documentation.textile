@@ -63,6 +63,15 @@ h3. Methods
  **/
 ```
 
+```javascript
+ /**
+ * DESCRIPTION
+ * @property NAME
+ * @static REQUIRED IF PROPERTY IS STATIC
+ * @type {TYPE}
+ **/
+```
+
 h3. Events
 
 Note, events must be declared after the class declaration for the class they are associated with.

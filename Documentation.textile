@@ -41,6 +41,16 @@ h3. Classes
  **/
 ```
 
+h3. Constructor
+
+```javascript
+ /**
+ * DESCRIPTION
+ * @constructor
+ * @param {TYPE} PARAM_NAME DESCRIPTION
+ **/
+```
+
 h3. Methods
 
 ```javascript

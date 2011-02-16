@@ -16,7 +16,13 @@ In addition to support for built in types:
 * Boolean
 * Number
 
-You can also specify custom types, such as {Point}
+You can also specify custom types, such as {Point}.
+
+You can specify that an Array expects a specific type like so:
+
+```javascript
+ Array[TYPE]
+```
 
 h3. Modules
 

@@ -30,11 +30,11 @@ This block should be at the top (under the license) of every JavaScript file:
 
 ```javascript
  /**
-  * The Easel Javascript library provides a retained graphics mode for canvas 
-  * including a full, hierarchical display list, a core interaction model, and 
-  * helper classes to make working with Canvas much easier.
-  * @module EaselJS
-  */
+ * The Easel Javascript library provides a retained graphics mode for canvas 
+ * including a full, hierarchical display list, a core interaction model, and 
+ * helper classes to make working with Canvas much easier.
+ * @module EaselJS
+ **/
 ```
 
 h3. Classes
@@ -43,6 +43,7 @@ h3. Classes
 /**
  * DESCRIPTION
  * @class CLASS_NAME
+ * @extends SUBCLASS
  * @static REQUIRED IF CLASS SHOULD NOT BE INSTANTIATED
  **/
 ```

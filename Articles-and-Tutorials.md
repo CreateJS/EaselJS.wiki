@@ -5,3 +5,7 @@ Provides a quick overview of EaselJS, and shows how to create a simple project t
 ## [Layering Multiple Canvas Elements using JavaScript and EaselJS](http://www.mikechambers.com/blog/2011/01/25/layering-multiple-canvas-elements-using-javascript-and-easeljs/)
 
 Demonstrates how to manage multiple Stages and Canvases using EaselJS.
+
+## [Playing around with the HTML5 Canvas Element using EaselJS and JQuery](http://www.giantflyingsaucer.com/blog/?p=2164/)
+
+Render some text on the canvas and rotate it around

@@ -76,6 +76,7 @@ h3. Properties
  * DESCRIPTION
  * @property NAME
  * @static REQUIRED IF PROPERTY IS STATIC
+ * @final REQUIRED IF PROPERTY IS READ-ONLY
  * @type TYPE
  **/
 ```

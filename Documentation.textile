@@ -23,7 +23,7 @@ h4. Multiple Types
 You can specify that an argument takes multiple types like so:
 
 ```javascript
- TYPE1|TYPE2|TYPE3|...
+ TYPE1 | TYPE2 | TYPE3 | ...
 ```
 
 h4. Array Types

@@ -42,7 +42,9 @@ NOTE : The Google Closure compiler gives a warning with the Array type syntax ab
 
 However, in initial testing, the < > symbols broke the Yui Doc compiler. We will need to do some more testing once all of the docs are converted to Yui Doc.
 
-h3. Modules
+h3. Documentation Blocks
+
+h4. Modules
 
 This block should be at the top (under the license) of every JavaScript file:
 
@@ -55,7 +57,7 @@ This block should be at the top (under the license) of every JavaScript file:
  **/
 ```
 
-h3. Classes
+h4. Classes
 
 ```javascript
  /**
@@ -66,7 +68,7 @@ h3. Classes
  **/
 ```
 
-h3. Constructor
+h4. Constructor
 
 ```javascript
  /**
@@ -76,7 +78,7 @@ h3. Constructor
  **/
 ```
 
-h3. Methods
+h4. Methods
 
 ```javascript
  /**
@@ -88,7 +90,7 @@ h3. Methods
  **/
 ```
 
-h3. Properties
+h4. Properties
 
 ```javascript
  /**
@@ -100,7 +102,7 @@ h3. Properties
  **/
 ```
 
-h3. Events
+h4. Events
 
 Note, events must be declared after the class declaration for the class they are associated with.
 
@@ -112,7 +114,7 @@ Note, events must be declared after the class declaration for the class they are
  **/
 ```
 
-h3. Private / Protected Members
+h4. Private / Protected Members
 
 In general, all internal implimentation properties and methods should be marked as protected and not as private. Members should only be marked as private if they should not be accessed by subclasses.
 

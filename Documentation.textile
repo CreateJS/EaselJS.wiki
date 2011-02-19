@@ -24,6 +24,14 @@ You can specify that an Array expects a specific type like so:
  Array[TYPE]
 ```
 
+NOTE : The Google Closure compiler gives a warning with the Array type syntax above. It expects Array types in the following format:
+
+```javascript
+ Array.<TYPE>
+```
+
+However, in initial testing, the < > symbols broke the Yui Doc compiler. We will need to do some more testing once all of the docs are converted to Yui Doc.
+
 h3. Modules
 
 This block should be at the top (under the license) of every JavaScript file:

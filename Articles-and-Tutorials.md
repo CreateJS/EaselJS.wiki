@@ -9,3 +9,7 @@ Demonstrates how to manage multiple Stages and Canvases using EaselJS.
 ## [Playing around with the HTML5 Canvas Element using EaselJS and JQuery](http://www.giantflyingsaucer.com/blog/?p=2164/)
 
 Render some text on the canvas and rotate it around
+
+## [Using EaselJS to display a bitmap and create some effects](http://www.giantflyingsaucer.com/blog/?p=2275/)
+
+Shows you how to use the Bitmap class to display an image and when you click on it do a couple effects

@@ -90,7 +90,7 @@ h4. Constructor
  **/
 ```
 
-Note, the description is required. If it is not included, Yui Doc will throw a stack trace and abort doc generation. There is a ticket logged for the issue "here":http://yuilibrary.com/projects/yuidoc/ticket/2173368
+Note, the description is required. If it is not included, Yui Doc will throw a stack trace and abort doc generation. There is a ticket logged for the issue "here":http://yuilibrary.com/projects/yuidoc/ticket/2173368 .
 
 h4. Methods
 

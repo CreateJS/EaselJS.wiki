@@ -1,12 +1,12 @@
-We are currently in the process of switching from JSDoc to "YUI Doc":http://developer.yahoo.com/yui/yuidoc/ for documentation generation.
-
-h2. Yui Doc Documentation
+EaselJS uses "YUI Doc":http://developer.yahoo.com/yui/yuidoc/ for documentation generation.
 
 * "Official Yui Documentation":http://developer.yahoo.com/yui/yuidoc/
 * "Building Documentation with YUI Doc Slides":http://www.slideshare.net/ysaw/beautiful-documentation-with-yui-doc
 * "Building Documentation Yui Doc Video and Transcript":http://developer.yahoo.com/yui/theater/video.php?v=woods-yuiconf2009-yuidoc
 
-h3. Supported types
+
+
+h2. Documentation Conventions
 
 In addition to support for built in types:
 
@@ -18,7 +18,7 @@ In addition to support for built in types:
 
 You can also specify custom types, such as {Point}.
 
-h4. Multiple Types
+h3. Multiple Types
 
 You can specify that an argument takes multiple types like so:
 
@@ -26,7 +26,7 @@ You can specify that an argument takes multiple types like so:
  TYPE1 | TYPE2 | TYPE3 | ...
 ```
 
-h4. Array Types
+h3. Array Types
 
 You can specify that an Array expects a specific type like so:
 
@@ -54,9 +54,9 @@ In order to use these, you must use their HTML entity:
 { = &amp;#123;
 } = &amp;#125;
 
-h3. Documentation Blocks
+h2. Documentation Blocks
 
-h4. Modules
+h3. Modules
 
 This block should be at the top (under the license) of every JavaScript file:
 
@@ -69,7 +69,7 @@ This block should be at the top (under the license) of every JavaScript file:
  **/
 ```
 
-h4. Class / Constructor
+h3. Class / Constructor
 
 ```javascript
  /**
@@ -84,7 +84,7 @@ h4. Class / Constructor
 
 Note, the description is required. If it is not included, Yui Doc will throw a stack trace and abort doc generation. There is a ticket logged for the issue "here":http://yuilibrary.com/projects/yuidoc/ticket/2173368 .
 
-h4. Methods
+h3. Methods
 
 ```javascript
  /**
@@ -96,7 +96,7 @@ h4. Methods
  **/
 ```
 
-h4. Properties
+h3. Properties
 
 ```javascript
  /**
@@ -108,7 +108,7 @@ h4. Properties
  **/
 ```
 
-h4. Events
+h3. Events
 
 Note, events must be declared after the class declaration for the class they are associated with.
 
@@ -120,7 +120,7 @@ Note, events must be declared after the class declaration for the class they are
  **/
 ```
 
-h4. Private / Protected Members
+h3. Private / Protected Members
 
 In general, all internal implimentation properties and methods should be marked as protected and not as private. Members should only be marked as private if they should not be accessed by subclasses.
 

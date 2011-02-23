@@ -1,10 +1,28 @@
 EaselJS uses "YUI Doc":http://developer.yahoo.com/yui/yuidoc/ for documentation generation.
 
+h2. YUI Doc
+
 * "Official Yui Documentation":http://developer.yahoo.com/yui/yuidoc/
 * "Building Documentation with YUI Doc Slides":http://www.slideshare.net/ysaw/beautiful-documentation-with-yui-doc
 * "Building Documentation Yui Doc Video and Transcript":http://developer.yahoo.com/yui/theater/video.php?v=woods-yuiconf2009-yuidoc
 
+h2. Building Docs
 
+In order to build the docs, you must first install and configure YUI Doc according to the instructions on the YUI Doc page.
+
+Once YUI Doc is install and configured on your system, you can run the __build_docs.bash__ bash script from the builds directory.
+
+@build_docs.bash path-to-yuidoc.py build_version@
+
+For example:
+
+@build_docs.bash ~/bin/yuidoc.py 0.3.0@
+
+This will generate the docs and place them in the __build/output/docs directory__.
+
+Note, if the build script does not run, make sure it is set to be executable:
+
+@chmod 755 build_docs.bash@
 
 h2. Documentation Conventions
 

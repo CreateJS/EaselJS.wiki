@@ -42,6 +42,18 @@ NOTE : The Google Closure compiler gives a warning with the Array type syntax ab
 
 However, in initial testing, the < > symbols broke the Yui Doc compiler. We will need to do some more testing once all of the docs are converted to Yui Doc.
 
+
+h3. Reserved Characters
+
+The following charachters are not allowed in a param description:
+
+"{" and "}"
+
+In order to use these, you must use their HTML entity:
+
+{ = &amp;#123;
+} = &amp;#125;
+
 h3. Documentation Blocks
 
 h4. Modules

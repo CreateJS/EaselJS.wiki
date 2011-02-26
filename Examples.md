@@ -2,6 +2,8 @@
 
 ### [Resistor Calculator](http://halufa.blogspot.com/2011/02/resistor-value-calculator-in-html5.html)
 
+An electronic Resistor Calculator created using EaselJS.
+
 ### [Simple Animation](http://www.mikechambers.com/blog/2011/01/19/getting-started-with-the-canvas-element-and-easeljs/)
 
 Simple example that shows how to do basic animation in EaselJS.

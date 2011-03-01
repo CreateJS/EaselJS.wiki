@@ -1,4 +1,4 @@
-This page is for mapping development plans for future versions of EaselJS. All plans are subject to change. This page will be added to
+This page is for mapping development plans for future versions of EaselJS. All plans are subject to change.
 
 ## Guiding Principles
 There are 4 guiding principles to the EaselJS library. All development decisions should be made within the context of these principles:

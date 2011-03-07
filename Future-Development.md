@@ -16,12 +16,14 @@ Core areas of focus:
 
 * boundary calculations (likely via DisplayObject.getBounds)
 
-* filter framework (highly dependent on boundaries)
+* filter / effects framework
 
 * performance
 
 * device support (multi-touch, utilities)
 
 * helper methods (compatibility, interaction)
+
+* motion & animation
 
 ## Future

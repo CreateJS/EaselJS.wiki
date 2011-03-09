@@ -6,6 +6,7 @@ The Easel Javascript library provides a full, hierarchical display list, a core 
 * [[Examples]]  
 * [[Mouse Events]]
 * Release History
+* [[Future Development]]
 
 ### Project Administrative
 

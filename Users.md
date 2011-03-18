@@ -1,1 +1,1 @@
-End users of Easel can link to their work here.
+End users of Easel can link to their drafts here.

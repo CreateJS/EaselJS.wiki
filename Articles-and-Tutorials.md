@@ -17,3 +17,11 @@ Shows you how to use the Bitmap class to display an image and when you click on 
 ## [HTML5 Gaming: animating sprites in Canvas with EaselJS](http://blogs.msdn.com/b/davrous/archive/2011/07/21/html5-gaming-animating-sprites-in-canvas-with-easeljs.aspx)
 
 Simple 3 steps tutorials to show you how to use EaselJS to animate sprites
+
+## [HTML5 Gaming: building the core objects & handling collisions with EaselJS](http://blogs.msdn.com/b/davrous/archive/2011/07/29/html5-gaming-building-the-core-objects-amp-handling-collisions-with-easeljs.aspx)
+
+Let's see how to create some of the game objects like ennemies and a platformer hero. We will also see how to implement a simple collision mechanism between them.
+
+## [HTML5 Platformer: the complete port of the XNA game to <canvas> with EaselJS](http://blogs.msdn.com/b/davrous/archive/2011/09/09/html5-platformer-the-complete-port-of-the-xna-game-to-lt-canvas-gt-with-easeljs.aspx)
+
+Article about the complete porting of a XNA game to HTML5/Canvas with the help of the EaselJS gaming framework. You can play to the game here and download the complete source code! 

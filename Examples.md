@@ -28,6 +28,10 @@ Example that uses EaselJS to create designs / graphics based on spirals.
 
 Complete code is included.
 
+### [HTML5 Platformer](http://blogs.msdn.com/b/davrous/archive/2011/09/09/html5-platformer-the-complete-port-of-the-xna-game-to-lt-canvas-gt-with-easeljs.aspx)
+
+HTML5 platform game built on top of EaselJS. Complete code is included.
+
 ## Project Examples
 
 Example included as part of the project and checked into GitHub at [https://github.com/gskinner/EaselJS/tree/master/src/example](https://github.com/gskinner/EaselJS/tree/master/src/examples) .

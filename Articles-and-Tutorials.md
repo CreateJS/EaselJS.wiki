@@ -2,7 +2,7 @@ Note that some tutorials and examples may be out of date, and not work with the 
 
 ## Videos
 * [Introduction to EaselJS](http://gotoandlearn.com/play.php?id=152) : Lee Brimelow : Learn how to use this HTML5 canvas framework that is based on the Flash display list.
-
+* [Learning HTML5 Canvas with EaselJS](http://www.youtube.com/playlist?list=PL999858F6CC8ECB7E) A series of videos about creating content using EaselJS and Zoë.
 
 ## Tutorials
 * [Getting Started With EaselJS: A Flash-Like Interface for the HTML5 Canvas](http://active.tutsplus.com/tutorials/html5/getting-started-with-easeljs-a-flash-like-interface-for-the-html5-canvas/) A quick introduction to some of the key classes and concepts in EaselJS.

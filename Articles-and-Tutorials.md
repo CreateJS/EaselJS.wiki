@@ -5,6 +5,7 @@ Note that some tutorials and examples may be out of date, and not work with the 
 
 
 ## Tutorials
+* [Getting Started With EaselJS: A Flash-Like Interface for the HTML5 Canvas](http://active.tutsplus.com/tutorials/html5/getting-started-with-easeljs-a-flash-like-interface-for-the-html5-canvas/)
 * [Getting Started with EaselJS](http://www.mikechambers.com/blog/2011/01/19/getting-started-with-the-canvas-element-and-easeljs/) Provides a quick overview of EaselJS, and shows how to create a simple project that animates a shape.
 * [Layering Multiple Canvas Elements using JavaScript and EaselJS](http://www.mikechambers.com/blog/2011/01/25/layering-multiple-canvas-elements-using-javascript-and-easeljs/) Demonstrates how to manage multiple Stages and Canvases using EaselJS.
 * [Playing around with the HTML5 Canvas Element using EaselJS and JQuery](http://www.giantflyingsaucer.com/blog/?p=2164/) Render some text on the canvas and rotate it around

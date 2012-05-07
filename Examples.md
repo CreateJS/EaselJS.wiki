@@ -34,7 +34,7 @@ HTML5 platform game built on top of EaselJS. Complete code is included.
 
 ## Project Examples
 
-Example included as part of the project and checked into GitHub at [https://github.com/CreateJS/EaselJS/tree/master/src/example](https://github.com/CreateJS/EaselJS/tree/master/src/examples) .
+Example included as part of the project and checked into GitHub at [https://github.com/CreateJS/EaselJS/tree/master/example](https://github.com/CreateJS/EaselJS/tree/master/examples) .
 
 ### Bar Graph
 

@@ -21,7 +21,7 @@ This can be achieved by declaring easel as dependency for easel:
 require.config({
     shim: {
         easel: {
-            exports: 'easel'
+            exports: 'createjs'
         }
         tween: {
             deps: ['easel'],

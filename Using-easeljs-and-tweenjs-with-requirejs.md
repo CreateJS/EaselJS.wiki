@@ -5,7 +5,7 @@ To use **easeljs**, configure require this way:
 require.config({
     shim: {
         easel: {
-            exports: 'easel'
+            exports: 'createjs'
         }
     },
     paths: {

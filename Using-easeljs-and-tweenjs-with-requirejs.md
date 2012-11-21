@@ -33,5 +33,24 @@ require.config({
         tween: '../your/path/to/tweenjs'
     }   
 });
+
+```
+Then if you wanted to use Easel in a simple Backbone view, you could create: GameView.js
+
+define([
+	'jquery',
+	'underscore',
+	'backbone',
+	'easel'
+	], function($,_,Backbone) {
+	var GameView = Backbone.View.extend({
+		initialize : function(){
+			var canvas = document.getElementById('gameCanvas');
+            		var stage = new createjs.Stage(canvas); // all good - soldier on... 
+			console.log(stage, "GameView / initialize"); // quick test - stage is not null 
+	});
+	return GameView;
+}); 
+
 ```
 For more detailed information on requirejs configuration options, see [http://requirejs.org/docs/api.html#config](http://requirejs.org/docs/api.html#config)

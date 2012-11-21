@@ -36,7 +36,7 @@ require.config({
 
 ```
 Then if you wanted to use Easel in a simple Backbone view, you could create: GameView.js
-
+```
 define([
 	'jquery',
 	'underscore',
@@ -51,6 +51,5 @@ define([
 	});
 	return GameView;
 }); 
-
 ```
 For more detailed information on requirejs configuration options, see [http://requirejs.org/docs/api.html#config](http://requirejs.org/docs/api.html#config)

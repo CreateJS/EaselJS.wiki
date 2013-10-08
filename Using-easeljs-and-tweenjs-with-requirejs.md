@@ -22,7 +22,7 @@ require.config({
     shim: {
         easel: {
             exports: 'createjs'
-        }
+        },
         tween: {
             deps: ['easel'],
             exports: 'Tween'

@@ -16,7 +16,7 @@ require.config({
 The `paths` part is just a shortcut for convenience, so that you can easily reference easel.
 
 To use **easeljs** and **tweenjs**, you need to make sure that easeljs is loaded before tweenjs. Otherwise, tweenjs will not work properly - and it won’t even tell you!
-This can be achieved by declaring easel as dependency for easel:
+This can be achieved by declaring easel as dependency for tween:
 ```
 require.config({
     shim: {

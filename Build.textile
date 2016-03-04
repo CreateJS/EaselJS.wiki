@@ -79,4 +79,4 @@ git push --tags</code></pre>
 
 There is a good reference on tagging at
 
-"http://book.git-scm.com/3_git_tag.html":http://book.git-scm.com/3_git_tag.html
+"https://git-scm.com/book/en/v2/Git-Basics-Tagging":https://git-scm.com/book/en/v2/Git-Basics-Tagging

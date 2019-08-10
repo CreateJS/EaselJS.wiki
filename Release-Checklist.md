@@ -9,3 +9,4 @@ Steps to take for a new release.
 * Create and compress download file
 * Upload download file to GitHub
 * Tag release (via git)
+* Publish on NPM

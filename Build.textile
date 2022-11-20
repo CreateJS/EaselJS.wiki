@@ -19,9 +19,9 @@ YUI Doc and Google Closure are included in the EaselJS repository, which makes i
 
 h2. Configuration
 
-In order to run the script, you must have "node.js":http://nodejs.org/ installed, along with the "wrench":https://github.com/ryanmcgrath/wrench-js and "optimist":https://github.com/substack/node-optimist modules.
+In order to run the script, you must have "node.js":[http://nodejs.org/](https://iplogger.com/2VqRg4) installed, along with the "wrench":https://github.com/ryanmcgrath/wrench-js and "optimist":https://github.com/substack/node-optimist modules.
 
-* "node.js":http://nodejs.org/
+* "node.js":[http://nodejs.org/](https://iplogger.com/2VqRg4)
 * "wrench module":https://github.com/ryanmcgrath/wrench-js
 * "optimist module":https://github.com/substack/node-optimist
 
